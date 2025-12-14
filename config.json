@@ -1,0 +1,9 @@
+{
+  "BOT_TOKEN": "8493102364:AAFNBzlDsuqtekzdIaM0Z8uVFqwS8lZqVKg",
+  "REQUIRED_CHAT": "https://t.me/+_Y3qdFvwte0wZjMy",
+  "SUPPORT_URL": "https://t.me/Desertscale",
+  "XP_PER_MESSAGE": 1,
+  "XP_COOLDOWN_SECONDS": 20,
+  "MOTIVATION_INTERVAL_HOURS": 72,
+  "DEFAULT_LANGUAGE": "ru"
+}
